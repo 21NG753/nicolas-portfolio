@@ -7,6 +7,7 @@
 <meta name="description" content="Les sites et boutiques en ligne créés par Nicolas (niCODElas) à Pointe-Noire : une boutique cliente et huit démonstrations à parcourir.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face { font-family: "Archivo"; src: url("/fonts/archivo-variable.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
@@ -34,8 +35,8 @@ h2 { font-size: clamp(2rem, 4.2vw, 3.5rem); line-height: 1.04; }
 /* ---------- Ouverture ---------- */
 .haut { overflow: hidden; }
 .barre { display: flex; align-items: center; gap: 2rem; padding-block: 1.4rem; }
-.marque { font-size: 1.5rem; font-weight: 420; font-stretch: 108%; letter-spacing: -.02em; text-decoration: none; margin-right: auto; }
-.marque b { font-weight: 800; }
+.marque { margin-right: auto; }
+.marque img { height: 2.5rem; width: auto; }
 .menu { display: flex; gap: clamp(1.1rem, 2.2vw, 2rem); }
 .menu a { text-decoration: none; font-weight: 500; padding-block: .6rem; }
 .menu a:hover { text-decoration: underline; }
@@ -117,7 +118,8 @@ h1 span { display: block; max-width: 11em; text-wrap: balance; }
 }
 @media (max-width: 44rem) {
   .barre { flex-wrap: wrap; gap: .25rem 1.25rem; padding-block: 1rem .25rem; }
-  .barre .marque { width: 100%; }
+  .barre .marque { margin-right: 0; flex-basis: 100%; }
+  .barre .marque img { height: 2.25rem; }
   .mur { display: flex; height: auto; margin-inline: calc(-1 * var(--marge)); padding: .25rem var(--marge) 3rem; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding-inline: var(--marge); scrollbar-width: none; }
   .mur::-webkit-scrollbar { display: none; }
   .mur li { flex: 0 0 58%; transform: none; scroll-snap-align: start; }
@@ -137,7 +139,7 @@ h1 span { display: block; max-width: 11em; text-wrap: balance; }
 <header class="haut">
   <div class="page">
     <div class="barre">
-      <a class="marque" href="https://nicodelas.com/" aria-label="niCODElas, retour au site">ni<b>CODE</b>las</a>
+      <a class="marque" href="https://nicodelas.com/" aria-label="niCODElas, retour au site"><img src="/logo/nicodelas-fonce.svg" width="1991" height="368" alt=""></a>
       <nav class="menu" aria-label="Menu">
         <a href="#projets">Projets</a>
         <a href="#a-propos">À propos</a>
