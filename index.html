@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nicolas, créateur de sites web à Pointe-Noire | Portfolio niCODElas</title>
-<meta name="description" content="Les sites et boutiques en ligne créés par Nicolas (niCODElas) à Pointe-Noire : une boutique cliente et huit démonstrations à parcourir.">
+<meta name="description" content="Les sites et boutiques en ligne créés par Nicolas (niCODElas) à Pointe-Noire : une boutique cliente, une application de gestion et huit autres démonstrations à parcourir.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -45,13 +45,13 @@ h1 { font-size: clamp(2.5rem, 5.9vw, 5.5rem); line-height: 1; }
 h1 span { display: block; max-width: 11em; text-wrap: balance; }
 .accueil p { max-width: 38ch; color: var(--gris); }
 /* Le mur de téléphones : chaque colonne monte à sa vitesse pendant le défilement */
-.mur { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: clamp(.6rem, 1.1vw, 1.1rem); height: clamp(22rem, 46vw, 40rem); margin-inline: -2.5vw; }
+.mur { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: clamp(.6rem, 1.1vw, 1.1rem); height: clamp(22rem, 46vw, 40rem); margin-inline: -2.5vw; }
 .mur li { transform: translateY(calc(var(--creux) + var(--monte, 0px))); will-change: transform; }
-.mur li:nth-child(1), .mur li:nth-child(9) { --creux: 9vw; }
-.mur li:nth-child(2), .mur li:nth-child(8) { --creux: 5.4vw; }
-.mur li:nth-child(3), .mur li:nth-child(7) { --creux: 2.7vw; }
-.mur li:nth-child(4), .mur li:nth-child(6) { --creux: .9vw; }
-.mur li:nth-child(5) { --creux: 0vw; }
+.mur li:nth-child(1), .mur li:nth-child(10) { --creux: 9vw; }
+.mur li:nth-child(2), .mur li:nth-child(9) { --creux: 5.4vw; }
+.mur li:nth-child(3), .mur li:nth-child(8) { --creux: 2.7vw; }
+.mur li:nth-child(4), .mur li:nth-child(7) { --creux: .9vw; }
+.mur li:nth-child(5), .mur li:nth-child(6) { --creux: 0vw; }
 .mur a { display: block; border-radius: clamp(.8rem, 1.4vw, 1.35rem); overflow: hidden; box-shadow: 0 0 0 1px rgb(5 3 22 / .1), 0 1.25rem 2.5rem -1.25rem rgb(5 3 22 / .35); transition: translate .45s cubic-bezier(.16, 1, .3, 1); }
 .mur a:hover { translate: 0 -.9rem; }
 .mur img { width: 100%; }
@@ -74,6 +74,7 @@ h1 span { display: block; max-width: 11em; text-wrap: balance; }
 
 #forma .ordinateur { outline: 1px solid rgb(244 245 238 / .16); }
 #forma .telephone { border-color: #4b5040; }
+#gestion .telephone { border-color: #35508a; }
 
 /* ---------- Autres projets ---------- */
 .autres { padding-block: var(--section); }
@@ -148,13 +149,14 @@ h1 span { display: block; max-width: 11em; text-wrap: balance; }
     </div>
     <div class="accueil">
       <h1><span>Moi, c’est Nicolas.</span> <span>Voici les sites que je crée.</span></h1>
-      <p>Je conçois des sites et des boutiques en ligne à Pointe-Noire. Chaque activité a son caractère, alors chaque site a le sien.</p>
+      <p>Je conçois des sites, des boutiques en ligne et des applications à Pointe-Noire. Chaque activité a son caractère, alors chaque site a le sien.</p>
     </div>
     <ul class="mur" aria-label="Accès rapide aux projets">
       <li><a href="#forma"><img src="/images/projets/forma-mur.webp" width="400" height="872" alt="FORMA CLUB sur téléphone"></a></li>
       <li><a href="#rivage"><img src="/images/projets/rivage-mur.webp" width="400" height="872" alt="RIVAGE sur téléphone"></a></li>
       <li><a href="#yllonna"><img src="/images/projets/yllonna-mur.webp" width="400" height="872" alt="Yllonna Shop sur téléphone"></a></li>
       <li><a href="#cadre"><img src="/images/projets/cadre-mur.webp" width="400" height="872" alt="CADRE sur téléphone"></a></li>
+      <li><a href="#gestion"><img src="/images/projets/gestion-mur.webp" width="400" height="872" alt="niCODElas Gestion sur téléphone"></a></li>
       <li><a href="#olive"><img src="/images/projets/olive-mur.webp" width="400" height="872" alt="Le Jardin d’Olive sur téléphone"></a></li>
       <li><a href="#passage"><img src="/images/projets/passage-mur.webp" width="400" height="872" alt="PASSAGE sur téléphone"></a></li>
       <li><a href="#nova"><img src="/images/projets/nova-mur.webp" width="400" height="872" alt="Garage Nova sur téléphone"></a></li>
@@ -177,6 +179,21 @@ h1 span { display: block; max-width: 11em; text-wrap: balance; }
       <div class="ecrans">
         <div class="cadre ordinateur" data-defile><img src="/images/projets/yllonna-ordinateur.webp" width="1280" height="1969" alt="La page d’accueil de Yllonna Shop sur ordinateur"></div>
         <div class="cadre telephone" data-defile><img src="/images/projets/yllonna-telephone.webp" width="560" height="4021" alt="La même page sur téléphone"></div>
+      </div>
+    </div>
+  </article>
+
+  <article class="projet" id="gestion" style="--fond:#0a2355;--encre:#f2f6ff;--action:#1267ea;--sur-action:#ffffff">
+    <div class="scene">
+      <div class="texte">
+        <h2>niCODElas Gestion</h2>
+        <p class="activite">Application, démonstration</p>
+        <p>Devis, factures, reçus et contrats, pensés pour le Congo. Le tableau de bord montre l’argent reçu et ce qu’on vous doit.</p>
+        <a class="bouton" href="https://nicodelas-gestion-demo.gloirebanza21.workers.dev/" target="_blank" rel="noopener">Essayer la démo</a>
+      </div>
+      <div class="ecrans">
+        <div class="cadre ordinateur" data-defile><img src="/images/projets/gestion-ordinateur.webp" width="1280" height="1800" loading="lazy" alt="Le tableau de bord de niCODElas Gestion sur ordinateur"></div>
+        <div class="cadre telephone" data-defile><img src="/images/projets/gestion-telephone.webp" width="560" height="4021" loading="lazy" alt="Le même tableau de bord sur téléphone"></div>
       </div>
     </div>
   </article>
@@ -277,7 +294,7 @@ h1 span { display: block; max-width: 11em; text-wrap: balance; }
       <p>Un second garage, plus sombre, tourné vers la prise de contact.</p>
     </li>
     </ul>
-    <p class="precision">Yllonna Shop est une vraie boutique, réalisée pour une cliente. Les huit autres sites sont des démonstrations : les entreprises, les produits et les prix sont inventés.</p>
+    <p class="precision">Yllonna Shop est une vraie boutique, réalisée pour une cliente. Les autres projets sont des démonstrations : les entreprises, les produits et les prix sont inventés.</p>
   </div>
 </section>
 
@@ -330,7 +347,7 @@ if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
       const p = projet ? borne(-r.top / (r.height - h)) : borne((h * .3 - r.top) / (h * .3 + r.height * .6));
       image.style.transform = `translate3d(0, ${-p * Math.max(0, image.offsetHeight - cadre.clientHeight)}px, 0)`;
     }
-    if (scrollY < 1.5 * h) colonnes.forEach((c, i) => c.style.setProperty("--monte", etroit.matches ? "0px" : `${-scrollY * (.05 + .045 * (4 - Math.abs(4 - i)))}px`));
+    if (scrollY < 1.5 * h) colonnes.forEach((c, i) => c.style.setProperty("--monte", etroit.matches ? "0px" : `${-scrollY * (.05 + .045 * (4 - Math.abs(4.5 - i)))}px`));
   };
   const demander = () => { if (!prevu) { prevu = true; requestAnimationFrame(placer); } };
   addEventListener("scroll", demander, { passive: true });
