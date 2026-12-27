@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Solivane Studio, architecture, ingénierie et formation BIM (démonstration)</title>
+<meta name="description" content="Site de démonstration créé par niCODElas pour un studio d’architecture imaginaire.">
+<meta name="theme-color" content="#dfe2dc">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <script type="module" crossorigin src="/solivane/assets/index-zSULVn7Y.js"></script>
+  <link rel="stylesheet" crossorigin href="/solivane/assets/index-Dhpu9Vx7.css">
+</head>
+<body>
+<header class="tete" id="tete">
+  <a class="marque" href="#accueil" data-pas="0"><b>Solivane</b> Studio</a>
+  <nav aria-label="Menu principal">
+    <a href="#architecture" data-pas="1">Architecture</a>
+    <a href="#ingenierie" data-pas="2">Ingénierie</a>
+    <a href="#formation">Formation BIM</a>
+    <a class="nav-contact" href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="recit" id="recit">
+  <div class="plateau" id="plateau">
+    <picture class="affiche"><source media="(max-aspect-ratio: 1/1)" srcset="/solivane/anim/m/arret-0.webp"><img src="/solivane/anim/d/arret-0.webp" alt="" fetchpriority="high"></picture>
+    <canvas id="scene" role="img" aria-label="Villa d’exemple. En défilant, la photo devient un dessin, puis une structure en béton, puis un modèle aux éléments séparés, avant de se reconstruire."></canvas>
+
+    <div class="texte actif" id="accueil">
+      <h1>Votre bâtiment, dessiné, calculé, modélisé.</h1>
+      <p>Architecture, bureau d’études et formation BIM, réunis dans un seul studio.</p>
+      <a class="bouton" href="#contact">Parler de mon projet</a>
+    </div>
+    <div class="texte" id="architecture">
+      <h2>On commence par le dessiner.</h2>
+      <p>Des espaces modernes et fonctionnels, conçus puis modélisés. Vous voyez votre projet avant le premier coup de pelle.</p>
+      <a class="lien" href="#contact" data-choix="Construire">Faire dessiner mon projet</a>
+    </div>
+    <div class="texte" id="ingenierie">
+      <h2>On vérifie qu’il tient debout.</h2>
+      <p>Les murs s’effacent, il reste ce qui porte. L’orange suit le poids du bâtiment jusqu’aux fondations : c’est ce que le calcul de structure vérifie.</p>
+      <a class="lien" href="#contact" data-choix="Calculer">Faire calculer une structure</a>
+    </div>
+    <div class="texte" id="bim">
+      <h2>On range tout dans un modèle.</h2>
+      <p>En BIM, chaque élément est un objet à part. Touchez un nom pour le retirer.</p>
+      <div class="couches" id="couches" role="group" aria-label="Éléments du bâtiment"></div>
+    </div>
+
+    <div class="texte" id="fini">
+      <h2>Il ne reste qu’à le construire.</h2>
+      <p>Du premier trait au modèle complet, un seul studio suit votre projet.</p>
+      <a class="bouton" href="#contact">Parler de mon projet</a>
+    </div>
+  </div>
+</section>
+
+<section class="projet" id="projets">
+  <div class="projet-tete">
+    <h2>Un projet, sous tous ses angles.</h2>
+    <p>Chaque réalisation aura sa page : le volume, la façade, le plan et la coupe.</p>
+  </div>
+  <div class="planche">
+    <div class="onglets" role="tablist" aria-label="Vues du projet"></div>
+    <figure id="vue" role="tabpanel"><img id="vueImg" src="/solivane/vues/volume.webp" width="1600" height="1000" alt=""></figure>
+    <p class="exemple">Villa imaginaire, créée pour cette démonstration.</p>
+  </div>
+</section>
+
+<section class="formation" id="formation">
+  <img src="/solivane/vues/modele.webp" width="1600" height="1000" loading="lazy" alt="La villa d’exemple dont la toiture, le bois et l’étage sont séparés de la structure.">
+  <div>
+    <h2>Ce modèle, apprenez à le construire.</h2>
+    <p>La formation BIM vous apprend à maîtriser les logiciels professionnels, pour vos propres projets.</p>
+    <a class="bouton" href="#contact" data-choix="Me former">Demander le programme</a>
+    <p class="exemple">Studio et formation imaginaires, pour la démonstration.</p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Que voulez-vous faire ?</h2>
+  <form id="demande" novalidate>
+    <div class="choix" role="radiogroup" aria-label="Votre besoin">
+      <label><input type="radio" name="besoin" value="Construire" checked><span><b>Construire</b>Une maison, un immeuble, un local</span></label>
+      <label><input type="radio" name="besoin" value="Calculer"><span><b>Calculer</b>Une structure à étudier</span></label>
+      <label><input type="radio" name="besoin" value="Me former"><span><b>Me former</b>Aux logiciels BIM</span></label>
+    </div>
+    <div class="champs">
+      <div><label for="nom">Votre nom</label><input id="nom" autocomplete="name"></div>
+      <div><label for="lieu" id="lieuLabel">Où se trouve le terrain ?</label><input id="lieu"></div>
+      <div class="large"><label for="detail" id="detailLabel">Décrivez votre projet</label><textarea id="detail" rows="3"></textarea></div>
+    </div>
+    <div class="envoi">
+      <div class="apercu"><span>Votre message WhatsApp</span><p id="message" aria-live="polite"></p></div>
+      <div><button class="bouton" type="submit">Copier le message</button>
+      <p class="exemple" id="etat" role="status">Démonstration : rien n’est envoyé. Sur un vrai site, ce bouton ouvre WhatsApp.</p></div>
+    </div>
+  </form>
+</section>
+</main>
+
+<footer>
+  <span class="marque"><b>Solivane</b> Studio</span>
+  <span>Démonstration réalisée par <a href="https://nicodelas.com" target="_blank" rel="noopener">niCODElas</a>. Le studio est imaginaire.</span>
+</footer>
+</body>
+</html>

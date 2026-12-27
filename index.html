@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nicolas, créateur de sites web à Pointe-Noire | Portfolio niCODElas</title>
-<meta name="description" content="Les sites et boutiques en ligne créés par Nicolas (niCODElas) à Pointe-Noire : une boutique cliente, une application de gestion et huit autres démonstrations à parcourir.">
+<meta name="description" content="Les sites et boutiques en ligne créés par Nicolas (niCODElas) à Pointe-Noire : une boutique cliente, une application de gestion et neuf autres démonstrations à parcourir.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -45,13 +45,13 @@ h1 { font-size: clamp(2.5rem, 5.9vw, 5.5rem); line-height: 1; }
 h1 span { display: block; max-width: 11em; text-wrap: balance; }
 .accueil p { max-width: 38ch; color: var(--gris); }
 /* Le mur de téléphones : chaque colonne monte à sa vitesse pendant le défilement */
-.mur { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: clamp(.6rem, 1.1vw, 1.1rem); height: clamp(22rem, 46vw, 40rem); margin-inline: -2.5vw; }
+.mur { display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); gap: clamp(.6rem, 1.1vw, 1.1rem); height: clamp(22rem, 46vw, 40rem); margin-inline: -2.5vw; }
 .mur li { transform: translateY(calc(var(--creux) + var(--monte, 0px))); will-change: transform; }
-.mur li:nth-child(1), .mur li:nth-child(10) { --creux: 9vw; }
-.mur li:nth-child(2), .mur li:nth-child(9) { --creux: 5.4vw; }
-.mur li:nth-child(3), .mur li:nth-child(8) { --creux: 2.7vw; }
-.mur li:nth-child(4), .mur li:nth-child(7) { --creux: .9vw; }
-.mur li:nth-child(5), .mur li:nth-child(6) { --creux: 0vw; }
+.mur li:nth-child(1), .mur li:nth-child(11) { --creux: 9vw; }
+.mur li:nth-child(2), .mur li:nth-child(10) { --creux: 5.4vw; }
+.mur li:nth-child(3), .mur li:nth-child(9) { --creux: 2.7vw; }
+.mur li:nth-child(4), .mur li:nth-child(8) { --creux: .9vw; }
+.mur li:nth-child(5), .mur li:nth-child(6), .mur li:nth-child(7) { --creux: 0vw; }
 .mur a { display: block; border-radius: clamp(.8rem, 1.4vw, 1.35rem); overflow: hidden; box-shadow: 0 0 0 1px rgb(5 3 22 / .1), 0 1.25rem 2.5rem -1.25rem rgb(5 3 22 / .35); transition: translate .45s cubic-bezier(.16, 1, .3, 1); }
 .mur a:hover { translate: 0 -.9rem; }
 .mur img { width: 100%; }
@@ -156,6 +156,7 @@ h1 span { display: block; max-width: 11em; text-wrap: balance; }
       <li><a href="#rivage"><img src="/images/projets/rivage-mur.webp" width="400" height="872" alt="RIVAGE sur téléphone"></a></li>
       <li><a href="#yllonna"><img src="/images/projets/yllonna-mur.webp" width="400" height="872" alt="Yllonna Shop sur téléphone"></a></li>
       <li><a href="#cadre"><img src="/images/projets/cadre-mur.webp" width="400" height="872" alt="CADRE sur téléphone"></a></li>
+      <li><a href="#solivane"><img src="/images/projets/solivane-mur.webp" width="400" height="872" alt="Solivane Studio sur téléphone"></a></li>
       <li><a href="#gestion"><img src="/images/projets/gestion-mur.webp" width="400" height="872" alt="niCODElas Gestion sur téléphone"></a></li>
       <li><a href="#olive"><img src="/images/projets/olive-mur.webp" width="400" height="872" alt="Le Jardin d’Olive sur téléphone"></a></li>
       <li><a href="#passage"><img src="/images/projets/passage-mur.webp" width="400" height="872" alt="PASSAGE sur téléphone"></a></li>
@@ -179,6 +180,21 @@ h1 span { display: block; max-width: 11em; text-wrap: balance; }
       <div class="ecrans">
         <div class="cadre ordinateur" data-defile><img src="/images/projets/yllonna-ordinateur.webp" width="1280" height="1969" alt="La page d’accueil de Yllonna Shop sur ordinateur"></div>
         <div class="cadre telephone" data-defile><img src="/images/projets/yllonna-telephone.webp" width="560" height="4021" alt="La même page sur téléphone"></div>
+      </div>
+    </div>
+  </article>
+
+  <article class="projet" id="solivane" style="--fond:#c9d6de;--encre:#16232a;--action:#b8321d;--sur-action:#ffffff">
+    <div class="scene">
+      <div class="texte">
+        <h2>Solivane Studio</h2>
+        <p class="activite">Architecture en 3D, démonstration</p>
+        <p>Faites défiler : la villa devient un dessin, puis une structure, puis un modèle en pièces séparées, avant de se reconstruire.</p>
+        <a class="bouton" href="/solivane/" target="_blank" rel="noopener">Voir la villa s’animer</a>
+      </div>
+      <div class="ecrans">
+        <div class="cadre ordinateur" data-defile><img src="/images/projets/solivane-ordinateur.webp" width="1280" height="3200" loading="lazy" alt="La villa de Solivane Studio en photo, en dessin, en structure puis en modèle, sur ordinateur"></div>
+        <div class="cadre telephone" data-defile><img src="/images/projets/solivane-telephone.webp" width="560" height="4480" loading="lazy" alt="Les mêmes étapes sur téléphone"></div>
       </div>
     </div>
   </article>
@@ -347,7 +363,7 @@ if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
       const p = projet ? borne(-r.top / (r.height - h)) : borne((h * .3 - r.top) / (h * .3 + r.height * .6));
       image.style.transform = `translate3d(0, ${-p * Math.max(0, image.offsetHeight - cadre.clientHeight)}px, 0)`;
     }
-    if (scrollY < 1.5 * h) colonnes.forEach((c, i) => c.style.setProperty("--monte", etroit.matches ? "0px" : `${-scrollY * (.05 + .045 * (4 - Math.abs(4.5 - i)))}px`));
+    if (scrollY < 1.5 * h) colonnes.forEach((c, i) => c.style.setProperty("--monte", etroit.matches ? "0px" : `${-scrollY * (.05 + .045 * (4 - Math.abs(5 - i)))}px`));
   };
   const demander = () => { if (!prevu) { prevu = true; requestAnimationFrame(placer); } };
   addEventListener("scroll", demander, { passive: true });
